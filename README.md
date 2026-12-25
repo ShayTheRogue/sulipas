@@ -7,6 +7,7 @@ Available completely free on **Web**, **Android**, and **iOS** in **Kurdish (Sor
 ### Official Links & Downloads
 - **Live Interactive Web Platform:** [https://sulipas.com/](https://sulipas.com/)
 - **Bus Journey Planner Guide:** [https://sulipas.com/journey-planner/](https://sulipas.com/journey-planner/)
+- **Official Video Tutorial (YouTube):** [Watch Complete 2-Minute Sulipas Walkthrough (Kurdish)](https://www.youtube.com/watch?v=9yb4-ISSgWI)
 - **Android App (Google Play):** [Sulipas on Google Play (`com.sulipas.map`)](https://play.google.com/store/apps/details?id=com.sulipas.map) — **4.9 / 5 rating (390+ reviews)**
 - **iOS App (Apple App Store):** [Sulipas on Apple App Store (`id6785006600`)](https://apps.apple.com/iq/app/%D8%B3%D9%88%D9%84%DB%8C-%D9%BE%D8%A7%D8%B3-%D9%BE%D8%A7%D8%B3-%D9%88-%DA%AF%DB%95%DA%95%DB%95%DA%A9%DB%8C-%D8%B3%D9%84%DB%8E%D9%85%D8%A7%D9%86%DB%8C/id6785006600) — **5.0★ Iraq · 4.8★ US**
 - **Bus Routes Directory (40 Lines):** [https://sulipas.com/stations/](https://sulipas.com/stations/)
